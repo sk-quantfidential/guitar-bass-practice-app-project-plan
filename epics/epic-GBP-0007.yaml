@@ -1,0 +1,30 @@
+id: epic-GBP-0007
+title: "Accessibility"
+deliverable: ux-and-performance
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: screen-reader-and-focus
+    title: "Screen Reader & Focus Management"
+    status: planned
+    branch: "feature/epic-GBP-0007-screen-reader-and-focus"
+    tasks:
+      - id: add-focus-management
+        title: "Add proper focus management for keyboard navigation"
+        status: todo
+        depends_on: []
+      - id: add-fretboard-screen-reader
+        title: "Implement screen reader support for FretboardVisualizer"
+        status: todo
+        depends_on: []
+      - id: add-semantic-properties
+        title: "Add semantic properties to all remaining interactive elements"
+        status: todo
+        depends_on: []
+      - id: add-accessibility-testing
+        title: "Implement accessibility testing with Espresso Accessibility"
+        status: todo
+        depends_on:
+          - add-fretboard-screen-reader
+          - add-semantic-properties

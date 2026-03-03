@@ -1,0 +1,49 @@
+id: epic-GBP-0001
+title: "Testing & Stability"
+deliverable: mvp-completion
+status: in_progress
+created: "2026-03-03"
+
+milestones:
+  - id: fix-integration-tests
+    title: "Fix Integration Test Runtime Failures"
+    status: planned
+    branch: "feature/epic-GBP-0001-fix-integration-tests"
+    tasks:
+      - id: fix-set-content-twice
+        title: "Fix UIComponentTests.testOfflineModeIndicatorVisibility - setContent called twice error"
+        status: todo
+        depends_on: []
+      - id: fix-multiple-accessibility-nodes
+        title: "Fix UIComponentTests.testAccessibilitySettingsToggle - multiple High Contrast nodes"
+        status: todo
+        depends_on: []
+      - id: fix-remaining-integration-failures
+        title: "Resolve remaining connectedDebugAndroidTest runtime failures"
+        status: todo
+        depends_on:
+          - fix-set-content-twice
+          - fix-multiple-accessibility-nodes
+
+  - id: expand-test-coverage
+    title: "Expand Test Coverage"
+    status: planned
+    branch: "feature/epic-GBP-0001-expand-test-coverage"
+    tasks:
+      - id: add-ui-component-tests
+        title: "Add real UI tests for nested scrollable and error scenarios"
+        status: todo
+        depends_on: []
+      - id: add-offline-integration-tests
+        title: "Add integration tests for offline capabilities"
+        status: todo
+        depends_on: []
+      - id: add-exercise-e2e-tests
+        title: "Add end-to-end tests for exercise creation and playback flows"
+        status: todo
+        depends_on:
+          - add-ui-component-tests
+      - id: add-performance-tests
+        title: "Add performance tests for large exercise lists"
+        status: todo
+        depends_on: []

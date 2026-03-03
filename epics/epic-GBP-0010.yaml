@@ -1,0 +1,38 @@
+id: epic-GBP-0010
+title: "Technical Debt & Build Tooling"
+deliverable: documentation-and-debt
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: code-cleanup
+    title: "Code Cleanup & Standardization"
+    status: planned
+    branch: "feature/epic-GBP-0010-code-cleanup"
+    tasks:
+      - id: remove-unused-imports
+        title: "Remove unused imports and variables across all Kotlin files"
+        status: todo
+        depends_on: []
+      - id: standardize-error-handling
+        title: "Standardize error handling patterns to use Result sealed class consistently"
+        status: todo
+        depends_on: []
+      - id: create-reusable-components
+        title: "Extract reusable component library (ExerciseGrid, ExerciseFilter)"
+        status: todo
+        depends_on: []
+
+  - id: build-system-improvements
+    title: "Build System & Static Analysis"
+    status: planned
+    branch: "feature/epic-GBP-0010-build-system-improvements"
+    tasks:
+      - id: add-static-analysis
+        title: "Integrate detekt or ktlint for static code analysis"
+        status: todo
+        depends_on: []
+      - id: optimize-build-performance
+        title: "Optimize Gradle build configuration and caching"
+        status: todo
+        depends_on: []

@@ -1,0 +1,12 @@
+id: documentation-and-debt
+title: "Documentation & Technical Debt"
+owner: "Stuart"
+status: active
+epics:
+  - epic-GBP-0009
+  - epic-GBP-0010
+success_criteria:
+  - "Public APIs documented with KDoc"
+  - "Architecture decisions recorded"
+  - "No unused imports or variable warnings"
+  - "Static analysis tooling integrated into build"

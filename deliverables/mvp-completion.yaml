@@ -1,0 +1,14 @@
+id: mvp-completion
+title: "MVP Completion & Stability"
+owner: "Stuart"
+status: active
+epics:
+  - epic-GBP-0001
+  - epic-GBP-0002
+  - epic-GBP-0003
+  - epic-GBP-0004
+success_criteria:
+  - "All integration tests pass on device/emulator"
+  - "Data model consistent across domain, entity, and proto layers"
+  - "Exercise creation workflow complete with validation and preview"
+  - "Offline exercise storage and playback functional"

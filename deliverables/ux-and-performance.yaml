@@ -1,0 +1,14 @@
+id: ux-and-performance
+title: "UX Polish & Performance"
+owner: "Stuart"
+status: active
+epics:
+  - epic-GBP-0005
+  - epic-GBP-0006
+  - epic-GBP-0007
+  - epic-GBP-0008
+success_criteria:
+  - "MainScreen decomposed into focused composables under 200 lines each"
+  - "LazyColumn items keyed for optimal recomposition"
+  - "Dynamic color support on Android 12+"
+  - "Screen reader navigable fretboard visualizer"

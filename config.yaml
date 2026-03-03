@@ -1,0 +1,8 @@
+project:
+  code: "GBP"
+  name: "Guitar & Bass Practice App"
+
+priorities:
+  - mvp-completion
+  - ux-and-performance
+  - documentation-and-debt

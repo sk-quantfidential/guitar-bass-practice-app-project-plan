@@ -1,0 +1,46 @@
+id: epic-GBP-0005
+title: "UI Architecture & Navigation"
+deliverable: ux-and-performance
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: decompose-main-screen
+    title: "Decompose MainScreen & Improve Navigation"
+    status: planned
+    branch: "feature/epic-GBP-0005-decompose-main-screen"
+    tasks:
+      - id: extract-tab-composables
+        title: "Extract MainScreen tabs into separate focused composables"
+        status: todo
+        depends_on: []
+      - id: implement-navigation-compose
+        title: "Implement modern Navigation Compose patterns with type-safe routes"
+        status: todo
+        depends_on:
+          - extract-tab-composables
+      - id: add-saved-state-handle
+        title: "Add SavedStateHandle for configuration change state preservation"
+        status: todo
+        depends_on:
+          - implement-navigation-compose
+
+  - id: lazy-list-performance
+    title: "LazyColumn Performance Optimization"
+    status: planned
+    branch: "feature/epic-GBP-0005-lazy-list-performance"
+    tasks:
+      - id: add-lazy-column-keys
+        title: "Add keys to all LazyColumn/LazyRow items"
+        status: todo
+        depends_on: []
+      - id: optimize-exercise-library-list
+        title: "Optimize ExerciseLibraryTab list rendering with proper keys"
+        status: todo
+        depends_on:
+          - add-lazy-column-keys
+      - id: restore-suggested-prompts-lazy
+        title: "Convert SuggestedPromptsSection back to LazyColumn with keys"
+        status: todo
+        depends_on:
+          - add-lazy-column-keys

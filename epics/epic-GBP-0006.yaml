@@ -1,0 +1,24 @@
+id: epic-GBP-0006
+title: "Material 3 & Theming"
+deliverable: ux-and-performance
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: dynamic-color-and-motion
+    title: "Dynamic Color & Material 3 Motion"
+    status: planned
+    branch: "feature/epic-GBP-0006-dynamic-color-and-motion"
+    tasks:
+      - id: implement-dynamic-color
+        title: "Implement dynamic color support for Android 12+ (Material You)"
+        status: todo
+        depends_on: []
+      - id: add-material3-transitions
+        title: "Add Material 3 motion and shared element transitions"
+        status: todo
+        depends_on: []
+      - id: enhance-elevation-surfaces
+        title: "Enhance elevation and surface handling per Material 3 spec"
+        status: todo
+        depends_on: []
