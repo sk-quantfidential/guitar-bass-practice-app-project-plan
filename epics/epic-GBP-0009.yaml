@@ -1,0 +1,24 @@
+id: epic-GBP-0009
+title: "Documentation"
+deliverable: documentation-and-debt
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: code-documentation
+    title: "Code & Architecture Documentation"
+    status: planned
+    branch: "feature/epic-GBP-0009-code-documentation"
+    tasks:
+      - id: add-kdoc-public-apis
+        title: "Add KDoc comments for all public API surfaces"
+        status: todo
+        depends_on: []
+      - id: document-architecture-decisions
+        title: "Document key architecture decisions as ADRs"
+        status: todo
+        depends_on: []
+      - id: create-component-examples
+        title: "Create component usage examples for custom composables"
+        status: todo
+        depends_on: []

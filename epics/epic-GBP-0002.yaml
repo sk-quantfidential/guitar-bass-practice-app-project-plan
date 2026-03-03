@@ -1,0 +1,44 @@
+id: epic-GBP-0002
+title: "Data Model & Storage Consistency"
+deliverable: mvp-completion
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: fix-data-model-inconsistencies
+    title: "Resolve Data Model Inconsistencies"
+    status: planned
+    branch: "feature/epic-GBP-0002-fix-data-model-inconsistencies"
+    tasks:
+      - id: fix-progress-percentage-type
+        title: "Verify and fix ExerciseProgress percentage field type (Int vs Float)"
+        status: todo
+        depends_on: []
+      - id: fix-playback-state-api
+        title: "Add missing volume/speed parameters to ExercisePlaybackState"
+        status: todo
+        depends_on: []
+      - id: fix-engine-event-signature
+        title: "Validate and fix ExerciseEngine.handleEvent() method signature"
+        status: todo
+        depends_on: []
+
+  - id: database-schema-hardening
+    title: "Database Schema Validation & Hardening"
+    status: planned
+    branch: "feature/epic-GBP-0002-database-schema-hardening"
+    tasks:
+      - id: validate-entity-relationships
+        title: "Audit and fix all Room entity relationships and foreign keys"
+        status: todo
+        depends_on: []
+      - id: add-migration-tests
+        title: "Add migration tests for database schema changes"
+        status: todo
+        depends_on:
+          - validate-entity-relationships
+      - id: add-database-indexes
+        title: "Add database indexes for common query patterns"
+        status: todo
+        depends_on:
+          - validate-entity-relationships

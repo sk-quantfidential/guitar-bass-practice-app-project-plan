@@ -1,0 +1,25 @@
+id: epic-GBP-0004
+title: "Offline Capabilities"
+deliverable: mvp-completion
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: offline-storage-and-sync
+    title: "Offline Storage & Sync"
+    status: planned
+    branch: "feature/epic-GBP-0004-offline-storage-and-sync"
+    tasks:
+      - id: implement-offline-exercise-storage
+        title: "Implement offline exercise storage with local-first persistence"
+        status: todo
+        depends_on: []
+      - id: add-sync-mechanism
+        title: "Add sync mechanism for reconciling offline changes when online"
+        status: todo
+        depends_on:
+          - implement-offline-exercise-storage
+      - id: improve-offline-indicator-ux
+        title: "Improve offline mode indicator and UX feedback"
+        status: todo
+        depends_on: []

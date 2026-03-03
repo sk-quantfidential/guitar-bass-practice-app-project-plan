@@ -1,0 +1,42 @@
+id: epic-GBP-0008
+title: "Memory & Rendering Performance"
+deliverable: ux-and-performance
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: compose-performance
+    title: "Compose Recomposition & Memory Optimization"
+    status: planned
+    branch: "feature/epic-GBP-0008-compose-performance"
+    tasks:
+      - id: add-disposable-effects
+        title: "Add DisposableEffect for cleanup in heavy components"
+        status: todo
+        depends_on: []
+      - id: fix-launched-effect-keys
+        title: "Fix LaunchedEffect keys to prevent unnecessary re-launches"
+        status: todo
+        depends_on: []
+      - id: add-lazy-loading
+        title: "Implement lazy loading for exercise lists and fretboard diagrams"
+        status: todo
+        depends_on: []
+      - id: add-image-caching
+        title: "Add image caching for fretboard diagrams"
+        status: todo
+        depends_on: []
+
+  - id: database-performance
+    title: "Database Query Performance"
+    status: planned
+    branch: "feature/epic-GBP-0008-database-performance"
+    tasks:
+      - id: implement-query-caching
+        title: "Implement query result caching for frequent reads"
+        status: todo
+        depends_on: []
+      - id: optimize-large-dataset-handling
+        title: "Optimize pagination and large dataset handling"
+        status: todo
+        depends_on: []

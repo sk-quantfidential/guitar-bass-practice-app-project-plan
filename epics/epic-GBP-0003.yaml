@@ -1,0 +1,25 @@
+id: epic-GBP-0003
+title: "Exercise Creation Workflow"
+deliverable: mvp-completion
+status: planned
+created: "2026-03-03"
+
+milestones:
+  - id: exercise-validation-and-preview
+    title: "Exercise Validation & Preview"
+    status: planned
+    branch: "feature/epic-GBP-0003-exercise-validation-and-preview"
+    tasks:
+      - id: add-exercise-parameter-validation
+        title: "Add validation rules for exercise creation parameters"
+        status: todo
+        depends_on: []
+      - id: implement-exercise-preview
+        title: "Implement exercise preview before saving"
+        status: todo
+        depends_on:
+          - add-exercise-parameter-validation
+      - id: add-exercise-templates
+        title: "Add exercise templates and presets for common patterns"
+        status: todo
+        depends_on: []
